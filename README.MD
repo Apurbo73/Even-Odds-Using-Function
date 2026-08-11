@@ -1,6 +1,6 @@
 
-Even-Odds Using Function
-Great question! The **`f`** means **formatted string** (f-string) in Python.
+**Even-Odds Using Function**
+ The **`f`** means **formatted string** (f-string) in Python.
 
 It lets you put variables directly inside a string using `{}`.
 
